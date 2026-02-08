@@ -1,0 +1,14 @@
+services:
+  remmina:
+    image: linuxserver/remmina:1.4.35
+    container_name: remmina
+    environment:
+      - PUID=1026
+      - PGID=100
+      - TZ=Asia/Shanghai
+      - CUSTOM_USER=mxuexxmy
+      - PASSWORD=mxuexxmy
+    ports:
+      - "3000:3000"
+    volumes:
+      - /volume1/docker/remmina:/config
